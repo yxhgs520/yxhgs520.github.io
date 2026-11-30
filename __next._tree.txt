@@ -5,4 +5,4 @@
 :HL["/_next/static/css/b20325febb04546d.css","style"]
 :HL["/screens/lpq-icon.png","image"]
 :HL["/screens/ss-icon.png","image"]
-0:{"buildId":"xoR4PB9S2rPoWLvES9QGW","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"vZmbtAj8Gd3wluoJ-3sxr","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
